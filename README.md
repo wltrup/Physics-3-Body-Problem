@@ -1,4 +1,4 @@
-# The 3-Body Problem
+# The Newtonian 3-Body Problem
 
 An introductory exploration of the Newtonian 3-body problem. This is work in progress.
 
